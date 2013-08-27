@@ -10,11 +10,13 @@ First add to your pom.xml file information about snapshot repository for spring-
 
 {{{
 <repositories>
+...
     <repository>
         <id>spring-snapshot</id>
         <name>Spring Maven SNAPSHOT Repository</name>
         <url>http://repo.springsource.org/libs-snapshot</url>
     </repository>
+...
 <repositories>
 }}}
 
@@ -51,6 +53,7 @@ Snapshot spring repository:
     <url>http://repo.springsource.org/libs-snapshot</url>
 </repository>
 }}}
+
 Snapshot spring plugin repository:
 {{{
 <pluginRepository>
@@ -59,7 +62,9 @@ Snapshot spring plugin repository:
 </pluginRepository>
 }}}
 
+The best way to do that without polluting spring-data-elasticsearch pom.xml is create/edit 'settings.xml' file in your '.m2' folder.
 
+Example of the file can be found [[https://github.com/akonczak/spring-data-elasticsearch-mvn-config/blob/master/settings.xml|here]]
 
 
 
