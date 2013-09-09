@@ -39,11 +39,11 @@ Having both entries in the pom file you should be able to use spring-data-elasti
 
 **Case 2:**
 
-I have a plane to develop new feature / or extend existing ones.
+I have a plan to develop new feature / or extend existing ones.
 
 How to configure your project:
 
-Project has dependencies with spring-data-parent to fulfil that we need to add information about snapshot spring repository and snapshot spring plugin repository.
+Project has dependencies with spring-data-parent to fulfill that we need to add information about snapshot spring repository and snapshot spring plugin repository.
 
 Snapshot spring repository:
 {{{
@@ -65,5 +65,4 @@ Snapshot spring plugin repository:
 The best way to do that without polluting spring-data-elasticsearch pom.xml is create / edit 'settings.xml' file in your '.m2' folder.
 
 Example of the file can be found [[here|https://github.com/akonczak/spring-data-elasticsearch-mvn-config/blob/master/settings.xml]]
-
 
