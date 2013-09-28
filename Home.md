@@ -1,5 +1,9 @@
 Welcome to the spring-data-elasticsearch wiki!
 
+Support:
+
+[Geolocation](https://github.com/spring-projects/spring-data-elasticsearch/wiki/Geolocation)
+
 Help pages:
 
 [How to start with spring-data-elasticsearch](https://github.com/SpringSource/spring-data-elasticsearch/wiki/How-to-start-with-spring-data-elasticsearch)
