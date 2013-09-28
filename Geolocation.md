@@ -1,1 +1,1 @@
-Quick guide how to user Geolocation
+Quick guide how to use Geolocation
