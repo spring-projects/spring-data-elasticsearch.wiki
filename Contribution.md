@@ -1,6 +1,6 @@
 ## Search JIRA first; create an issue if necessary
 
-Is there already an issue that addresses your concern?  Do a bit of searching in our [JIRA issue tracker][] to see if you can find something similar. If not, please create a new issue before submitting a pull request unless the change is truly trivial, e.g. typo fixes, removing compiler warnings, etc.
+Is there already an issue that addresses your concern?  Do a bit of searching in our [JIRA issue tracker](https://jira.springsource.org/browse/DATAES) to see if you can find something similar. If not, please create a new issue before submitting a pull request unless the change is truly trivial, e.g. typo fixes, removing compiler warnings, etc.
 
 ## Sign the contributor license agreement
 
