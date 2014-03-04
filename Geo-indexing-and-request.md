@@ -1,4 +1,3 @@
-### Geo indexing and request
 
 You can make request using geo_distance filter. This can be done using GeoPoint object.
 
