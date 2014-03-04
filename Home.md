@@ -2,7 +2,7 @@ Welcome to the spring-data-elasticsearch wiki!
 
 Support:
 
-[Geolocation](https://github.com/spring-projects/spring-data-elasticsearch/wiki/Geolocation)
+[Geolocation](https://github.com/spring-projects/spring-data-elasticsearch/wiki/Geo-indexing-and-request)
 
 Help pages:
 
@@ -10,4 +10,4 @@ Help pages:
 
 [Missing plugin com.springsource.bundlor:com.springsource.bundlor.maven](https://github.com/SpringSource/spring-data-elasticsearch/wiki/%5BHELP%5D-Missing-plugin-com.springsource.bundlor:com.springsource.bundlor.maven:1.0.0.RELEASE)
 
-[Custom ObjecMapper](https://github.com/spring-projects/spring-data-elasticsearch/wiki/Custom-ObjectMapper)
+[Custom ObjectMapper](https://github.com/spring-projects/spring-data-elasticsearch/wiki/Custom-ObjectMapper)
