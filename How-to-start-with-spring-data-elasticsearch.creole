@@ -1,4 +1,4 @@
-**First you will need to answer to yourself how you will use this framework.**
+**First you will need to ask yourself how you will use this framework.**
 
 **Case 1:**
 
