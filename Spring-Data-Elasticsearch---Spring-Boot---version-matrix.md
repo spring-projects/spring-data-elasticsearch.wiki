@@ -33,5 +33,8 @@ To change version of ES from 1.5.2 to 1.7.2 add elasticsearch.version into your 
 </properties>
 ```
 
+##3. Caused by: java.lang.IllegalArgumentException: @ConditionalOnMissingBean annotations must specify at least one bean (type, name or annotation)
+
+You have mixed version of Spring Boot 1.3.5 with ES 2.x.x and this will not work - please look at Point 1.
 
   
