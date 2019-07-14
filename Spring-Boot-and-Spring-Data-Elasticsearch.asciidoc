@@ -1,3 +1,4 @@
+:toc:
 Spring Boot defines in it's dependency bom the versions of the different libraries that are supported in the respective Spring Boot version. It specifies a version for Spring Data Elasticsearch and one for Elasticsearch as well.
 
 == Versions
