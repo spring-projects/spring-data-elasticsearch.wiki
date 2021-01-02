@@ -1,3 +1,7 @@
+| ⚠️ **the `ObjectMapper` was removed in Spring Data Elasticsearch 4.0!** |
+|---|
+
+
 How to use custom ObjectMapper?
 
 1. Create new Class and implement Interface EntityMapper
