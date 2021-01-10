@@ -1,1 +1,1 @@
-⚠️ This page was deprecated in favor of a compatibility matrix in the [repository readme](https://github.com/spring-projects/spring-data-elasticsearch#maven-configuration).
+⚠️ This page was deprecated in favour of a compatibility matrix in the [reference documentation](https://docs.spring.io/spring-data/elasticsearch/docs/current/reference/html/#preface.versions).
